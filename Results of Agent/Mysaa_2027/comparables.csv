@@ -1,0 +1,6 @@
+Film_ID,Film,Release_Date,Opening_Gross_INR_Cr,Gross_Source_IDs,Genre,Cast,Franchise_Remake,Genre_Reason,Cast_Reason,Franchise_Reason,Flags
+TEL-014,Sarileru Neekevvaru,2020-01-11,53.00,SRC-014; SRC-117,50,50,100,"Action; comedy; drama - comedy element absent in Mysaa descriptions (partly similar)","Shares Rashmika Mandanna; male-star-led film (partly similar)","Original film; no remake/sequel link, as with Mysaa (inferred)","Two trackers agree; preview treatment unstated"
+TEL-007,Pushpa: The Rise (Part 1),2021-12-17,52.80,SRC-007; SRC-113,75,50,25,"Action drama (SRC-029) close to action thriller/drama","Shares Rashmika Mandanna; Allu Arjun-led (partly similar)","Part 1 of a franchise vs. Mysaa standalone (weak link)","Two trackers agree; preview treatment unstated"
+TEL-012,Acharya,2022-04-29,43.30,SRC-012; SRC-115,75,0,100,"Action/drama (SRC-035)","No shared principal cast","Original film (inferred)","Two trackers agree; preview treatment unstated"
+TEL-011,Veera Simha Reddy,2023-01-12,39.30,SRC-011; SRC-034,75,0,100,"Action/crime/drama (SRC-034)","No shared principal cast","Original film (inferred)","Single-source India gross; preview treatment unstated"
+TEL-009,Sarkaru Vaari Paata,2022-05-12,55.50,SRC-009; SRC-031,75,0,100,"Action (SRC-031)","No shared principal cast","Original film (inferred)","Single-source India gross; preview treatment unstated"

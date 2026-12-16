@@ -1,0 +1,6 @@
+Similarity: {'Sarileru Neekevvaru': 66.67, 'Pushpa: The Rise (Part 1)': 50.0, 'Acharya': 58.33, 'Veera Simha Reddy': 58.33, 'Sarkaru Vaari Paata': 58.33}
+Sum(s*g)= 14229.166666666666  Sum(s)= 291.6666666666667
+Expected (equal weights): 48.79
+Conservative (min): 39.30  Optimistic (max): 55.50
+Unweighted mean (baseline only): 48.78
+Sensitivity, pilot weights 30/25/15 renormalised: 48.91
