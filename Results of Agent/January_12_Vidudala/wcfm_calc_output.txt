@@ -1,0 +1,9 @@
+similarity: {'Sankranthiki Vasthunam (2025)': 87.5, 'Sarileru Neekevvaru (2020)': 62.5, 'Mana Shankara Vara Prasad Garu (2026)': 75.0, 'Ala Vaikunthapurramuloo (2020)': 31.25}
+Expected: 38.67
+Min/Max: 27.14 / 53.00
+Unweighted mean: 40.38
+Legacy-weight expected: 38.47
+Leave out Sankranthiki Vasthunam (2025) -> 44.65
+Leave out Sarileru Neekevvaru (2020) -> 34.05
+Leave out Mana Shankara Vara Prasad Garu (2026) -> 38.79
+Leave out Ala Vaikunthapurramuloo (2020) -> 38.07
