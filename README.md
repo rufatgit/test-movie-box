@@ -1,2 +1,8 @@
 # test-movie-box
-MIBIA reports. `kaaka_2027/`: report for Kaaka (Chiranjeevi, 13 Jan 2027), comparables CSV and calculator script with output.
+MIBIA (Telugu film opening-day analysis) outputs.
+
+## kaaka_2027/
+- `Kaaka_MIBIA_Report.md` - 11-section report
+- `Kaaka_MIBIA_Workbook.xlsx` - live workbook (inputs, comparables, scoring, scenarios, sensitivity, indicators, risks, break-even, sources)
+- `comparables.csv` - comparables and fit scores
+- `wcfm_calc.py`, `wcfm_calc_output.txt` - independent calculator check
